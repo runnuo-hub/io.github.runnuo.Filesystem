@@ -1,5 +1,5 @@
 schema = 1
-id = "com.hihusky.Filesystem"
+id = "io.github.runnuo.Filesystem"
 name = "Filesystem"
 summary = "Read, write, edit, list, and search files in a workspace"
-developer = "com.hihusky"
+developer = "io.github.runnuo"

@@ -1,5 +1,5 @@
 schema = 1
-id = "com.hihusky.Filesystem"
+id = "io.github.runnuo.Filesystem"
 runtime_id = "filesystem"
 kind = "tool"
 version = "0.0.1"
