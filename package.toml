@@ -1,0 +1,11 @@
+schema = 1
+id = "com.hihusky.Filesystem"
+runtime_id = "filesystem"
+kind = "tool"
+version = "0.0.1"
+target = "linux-x86_64"
+digest = "4a1cd159e06242aeced21d5379535a08b23773772e823ee1e0e5404a02710548"
+
+[files]
+"tool.toml" = "96ae8af3e8d90cb3e280d6ab7fa62aa8f20830059430a86e1c50c86762755c80"
+"bin/nuo-tool-filesystem" = "dd32a653bb1d3c52b93ed27a292668c3226952f05818b54be017d8b6050fc727"
